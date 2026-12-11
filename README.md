@@ -1,0 +1,1 @@
+Had problems with github commits . Github is only pushing 1 project and not aallowing both projects to be pushed . Didnt have time in exam room to check and fix the issue ,please remark if possible .  Thank you 
